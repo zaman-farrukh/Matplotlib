@@ -17,3 +17,9 @@ ax.legend()
 
 plt.tight_layout() # Prevents labels from getting cut off
 plt.show()
+
+
+
+
+
+
